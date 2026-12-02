@@ -43,9 +43,7 @@ def solve_two(letters):
     cursor = "r"
     total = 0
     for key in "rvbgyo":
-        if key == "r":
-            total += counter[key] * 6
-        elif key in counter:
+        if key in counter:
             total += (counter[key] - 1) * 6 + get_distance(cursor, key)
             cursor = key
     return total
